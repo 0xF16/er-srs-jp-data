@@ -3,13 +3,13 @@
   "week": 1,
   "day": 1,
   "pattern": {
-    "jp": "わたしは ______です。ポーランドから きました。",
-    "pl": "Jestem ______. Przyjechałem z Polski."
+    "jp": "わたしは {{self_jp}}です。ポーランドから きました。",
+    "pl": "Jestem {{self_pl}}. Przyjechałem z Polski."
   },
   "dialogue": [
     { "id": "w01d1-d1", "speaker": "partner", "jp": "こんにちは。おなまえは なんですか。", "pl": "Dzień dobry. Jak masz na imię?" },
-    { "id": "w01d1-d2", "speaker": "me", "jp": "こんにちは。わたしは ______です。", "pl": "Dzień dobry. Jestem ______." },
-    { "id": "w01d1-d3", "speaker": "partner", "jp": "______さんですね。どちらから きましたか。", "pl": "______, tak? Skąd przyjechałeś?" },
+    { "id": "w01d1-d2", "speaker": "me", "jp": "こんにちは。わたしは {{self_jp}}です。", "pl": "Dzień dobry. Jestem {{self_pl}}." },
+    { "id": "w01d1-d3", "speaker": "partner", "jp": "{{self_jp}}さんですね。どちらから きましたか。", "pl": "{{self_pl}}, tak? Skąd przyjechałeś?" },
     { "id": "w01d1-d4", "speaker": "me", "jp": "ポーランドから きました。", "pl": "Przyjechałem z Polski." },
     { "id": "w01d1-d5", "speaker": "partner", "jp": "ポーランドの どこですか。", "pl": "Z jakiego miejsca w Polsce?" },
     { "id": "w01d1-d6", "speaker": "me", "jp": "クラクフです。", "pl": "Z Krakowa." },
@@ -17,7 +17,7 @@
     { "id": "w01d1-d8", "speaker": "me", "jp": "こちらこそ、よろしく おねがいします。", "pl": "Ja również, miło mi." }
   ],
   "swaps": [
-    { "id": "w01d1-s1", "jp": "わたしは ______です。", "pl": "Jestem ______." },
+    { "id": "w01d1-s1", "jp": "わたしは {{other_jp}}です。", "pl": "Jestem {{other_pl}}." },
     { "id": "w01d1-s2", "jp": "ドイツから きました。", "pl": "Przyjechałem z Niemiec." },
     { "id": "w01d1-s3", "jp": "ワルシャワです。", "pl": "Z Warszawy." }
   ]
