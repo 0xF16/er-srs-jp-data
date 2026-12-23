@@ -1,0 +1,7 @@
+{
+  "name": "ER SRS JP Data",
+  "version": 1,
+  "lessons": [
+    { "lesson": "w01d1", "file": "lessons/w01d1.json" }
+  ]
+}
