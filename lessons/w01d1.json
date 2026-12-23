@@ -3,22 +3,86 @@
   "week": 1,
   "day": 1,
   "pattern": {
-    "jp": "わたしは {{self_jp}}です。ポーランドから きました。",
+    "jp": "私は{{self_jp}}です。ポーランドから来ました。",
+    "kana": "わたしは{{self_jp}}です。ポーランドからきました。",
     "pl": "Jestem {{self_pl}}. Przyjechałem z Polski."
   },
   "dialogue": [
-    { "id": "w01d1-d1", "speaker": "partner", "jp": "こんにちは。おなまえは なんですか。", "pl": "Dzień dobry. Jak masz na imię?" },
-    { "id": "w01d1-d2", "speaker": "me", "jp": "こんにちは。わたしは {{self_jp}}です。", "pl": "Dzień dobry. Jestem {{self_pl}}." },
-    { "id": "w01d1-d3", "speaker": "partner", "jp": "{{self_jp}}さんですね。どちらから きましたか。", "pl": "{{self_pl}}, tak? Skąd przyjechałeś?" },
-    { "id": "w01d1-d4", "speaker": "me", "jp": "ポーランドから きました。", "pl": "Przyjechałem z Polski." },
-    { "id": "w01d1-d5", "speaker": "partner", "jp": "ポーランドの どこですか。", "pl": "Z jakiego miejsca w Polsce?" },
-    { "id": "w01d1-d6", "speaker": "me", "jp": "クラクフです。", "pl": "Z Krakowa." },
-    { "id": "w01d1-d7", "speaker": "partner", "jp": "そうですか。よろしく おねがいします。", "pl": "Rozumiem. Miło mi, polecam się." },
-    { "id": "w01d1-d8", "speaker": "me", "jp": "こちらこそ、よろしく おねがいします。", "pl": "Ja również, miło mi." }
+    {
+      "id": "w01d1-d1",
+      "speaker": "partner",
+      "jp": "こんにちは。お名前は何ですか。",
+      "kana": "こんにちは。おなまえはなんですか。",
+      "pl": "Dzień dobry. Jak masz na imię?"
+    },
+    {
+      "id": "w01d1-d2",
+      "speaker": "me",
+      "jp": "こんにちは。私は{{self_jp}}です。",
+      "kana": "こんにちは。わたしは{{self_jp}}です。",
+      "pl": "Dzień dobry. Jestem {{self_pl}}."
+    },
+    {
+      "id": "w01d1-d3",
+      "speaker": "partner",
+      "jp": "{{self_jp}}さんですね。どちらから来ましたか。",
+      "kana": "{{self_jp}}さんですね。どちらからきましたか。",
+      "pl": "{{self_pl}}, tak? Skąd przyjechałeś?"
+    },
+    {
+      "id": "w01d1-d4",
+      "speaker": "me",
+      "jp": "ポーランドから来ました。",
+      "kana": "ポーランドからきました。",
+      "pl": "Przyjechałem z Polski."
+    },
+    {
+      "id": "w01d1-d5",
+      "speaker": "partner",
+      "jp": "ポーランドのどこですか。",
+      "kana": "ポーランドのどこですか。",
+      "pl": "Z jakiego miejsca w Polsce?"
+    },
+    {
+      "id": "w01d1-d6",
+      "speaker": "me",
+      "jp": "クラクフです。",
+      "kana": "クラクフです。",
+      "pl": "Z Krakowa."
+    },
+    {
+      "id": "w01d1-d7",
+      "speaker": "partner",
+      "jp": "そうですか。よろしくお願いします。",
+      "kana": "そうですか。よろしくおねがいします。",
+      "pl": "Rozumiem. Miło mi, polecam się."
+    },
+    {
+      "id": "w01d1-d8",
+      "speaker": "me",
+      "jp": "こちらこそ、よろしくお願いします。",
+      "kana": "こちらこそ、よろしくおねがいします。",
+      "pl": "Ja również, miło mi."
+    }
   ],
   "swaps": [
-    { "id": "w01d1-s1", "jp": "わたしは {{other_jp}}です。", "pl": "Jestem {{other_pl}}." },
-    { "id": "w01d1-s2", "jp": "ドイツから きました。", "pl": "Przyjechałem z Niemiec." },
-    { "id": "w01d1-s3", "jp": "ワルシャワです。", "pl": "Z Warszawy." }
+    {
+      "id": "w01d1-s1",
+      "jp": "私は{{other_jp}}です。",
+      "kana": "わたしは{{other_jp}}です。",
+      "pl": "Jestem {{other_pl}}."
+    },
+    {
+      "id": "w01d1-s2",
+      "jp": "ドイツから来ました。",
+      "kana": "ドイツからきました。",
+      "pl": "Przyjechałem z Niemiec."
+    },
+    {
+      "id": "w01d1-s3",
+      "jp": "ワルシャワです。",
+      "kana": "ワルシャワです。",
+      "pl": "Z Warszawy."
+    }
   ]
 }
