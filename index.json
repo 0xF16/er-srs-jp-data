@@ -13,6 +13,10 @@
     {
       "lesson": "w01d3",
       "file": "lessons/w01d3.json"
+    },
+    {
+      "lesson": "w01d4",
+      "file": "lessons/w01d4.json"
     }
   ]
 }
