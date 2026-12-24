@@ -1,4 +1,117 @@
 {
   "version": 1,
-  "words": []
+  "words": [
+    {
+      "id": "dict-1",
+      "jp": "来ました",
+      "kana": "きました",
+      "pl": "przyszedłem, przyjechałem",
+      "sourceLesson": "w01d1",
+      "sourceSentenceJp": "ポーランドから きました。"
+    },
+    {
+      "id": "dict-2",
+      "jp": "どこ",
+      "kana": "どこ",
+      "pl": "gdzie",
+      "sourceLesson": "w01d1",
+      "sourceSentenceJp": "ポーランドの どこですか。"
+    },
+    {
+      "id": "dict-3",
+      "jp": "そうですか",
+      "kana": "そうですか",
+      "pl": "aha, rozumiem (reakcja na informację)",
+      "sourceLesson": "w01d1",
+      "sourceSentenceJp": "そうですか。よろしく おねがいします。"
+    },
+    {
+      "id": "dict-4",
+      "jp": "こちらこそ",
+      "kana": "こちらこそ",
+      "pl": "ja również, to ja dziękuję",
+      "sourceLesson": "w01d1",
+      "sourceSentenceJp": "こちらこそ、よろしく おねがいします。"
+    },
+    {
+      "id": "dict-5",
+      "jp": "今",
+      "kana": "いま",
+      "pl": "teraz",
+      "sourceLesson": "w01d2",
+      "sourceSentenceJp": "いま クラクフに すんでいます。"
+    },
+    {
+      "id": "dict-6",
+      "jp": "住んでいます",
+      "kana": "すんでいます",
+      "pl": "mieszkam, mieszka (stan)",
+      "sourceLesson": "w01d2",
+      "sourceSentenceJp": "いま どこに すんでいますか。"
+    },
+    {
+      "id": "dict-7",
+      "jp": "家族",
+      "kana": "かぞく",
+      "pl": "rodzina",
+      "sourceLesson": "w01d2",
+      "sourceSentenceJp": "かぞくと いっしょですか。"
+    },
+    {
+      "id": "dict-8",
+      "jp": "いっしょ",
+      "kana": "いっしょ",
+      "pl": "razem",
+      "sourceLesson": "w01d2",
+      "sourceSentenceJp": "かぞくと いっしょですか。"
+    },
+    {
+      "id": "dict-9",
+      "jp": "妻",
+      "kana": "つま",
+      "pl": "żona",
+      "sourceLesson": "w01d2",
+      "sourceSentenceJp": "はい、つまと こどもと すんでいます。"
+    },
+    {
+      "id": "dict-10",
+      "jp": "子ども",
+      "kana": "こども",
+      "pl": "dziecko, dzieci",
+      "sourceLesson": "w01d2",
+      "sourceSentenceJp": "はい、つまと こどもと すんでいます。"
+    },
+    {
+      "id": "dict-11",
+      "jp": "女の子",
+      "kana": "おんなのこ",
+      "pl": "dziewczynka",
+      "sourceLesson": "w01d2",
+      "sourceSentenceJp": "ふたりです。おんなのこと おとこのこです。"
+    },
+    {
+      "id": "dict-12",
+      "jp": "男の子",
+      "kana": "おとこのこ",
+      "pl": "chłopiec",
+      "sourceLesson": "w01d2",
+      "sourceSentenceJp": "ふたりです。おんなのこと おとこのこです。"
+    },
+    {
+      "id": "dict-13",
+      "jp": "町",
+      "kana": "まち",
+      "pl": "miasto",
+      "sourceLesson": "w01d2",
+      "sourceSentenceJp": "そうですか。クラクフは いい まちですね。"
+    },
+    {
+      "id": "dict-14",
+      "jp": "とても",
+      "kana": "とても",
+      "pl": "bardzo",
+      "sourceLesson": "w01d2",
+      "sourceSentenceJp": "はい、とても いい まちです。"
+    }
+  ]
 }
