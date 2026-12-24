@@ -1,0 +1,89 @@
+{
+  "lesson": "w01d2",
+  "week": 1,
+  "day": 2,
+  "titleJp": "どこに すんでいますか",
+  "pattern": {
+    "jp": "今クラクフに住んでいます。",
+    "kana": "いまクラクフにすんでいます。",
+    "pl": "Teraz mieszkam w Krakowie."
+  },
+  "dialogue": [
+    {
+      "id": "w01d2-d1",
+      "speaker": "partner",
+      "jp": "今どこに住んでいますか。",
+      "kana": "いまどこにすんでいますか。",
+      "pl": "Gdzie teraz mieszkasz?"
+    },
+    {
+      "id": "w01d2-d2",
+      "speaker": "me",
+      "jp": "クラクフに住んでいます。",
+      "kana": "クラクフにすんでいます。",
+      "pl": "Mieszkam w Krakowie."
+    },
+    {
+      "id": "w01d2-d3",
+      "speaker": "partner",
+      "jp": "家族といっしょですか。",
+      "kana": "かぞくといっしょですか。",
+      "pl": "Czy (mieszkasz) razem z rodziną?"
+    },
+    {
+      "id": "w01d2-d4",
+      "speaker": "me",
+      "jp": "はい、妻と子どもと住んでいます。",
+      "kana": "はい、つまとこどもとすんでいます。",
+      "pl": "Tak, mieszkam z żoną i dziećmi."
+    },
+    {
+      "id": "w01d2-d5",
+      "speaker": "partner",
+      "jp": "子どもはなんにんですか。",
+      "kana": "こどもはなんにんですか。",
+      "pl": "Ile masz dzieci?"
+    },
+    {
+      "id": "w01d2-d6",
+      "speaker": "me",
+      "jp": "ふたりです。女の子と男の子です。",
+      "kana": "ふたりです。おんなのことおとこのこです。",
+      "pl": "Dwoje. Dziewczynkę i chłopca."
+    },
+    {
+      "id": "w01d2-d7",
+      "speaker": "partner",
+      "jp": "そうですか。クラクフはいい町ですね。",
+      "kana": "そうですか。クラクフはいいまちですね。",
+      "pl": "Rozumiem. Kraków to ładne miasto, prawda?"
+    },
+    {
+      "id": "w01d2-d8",
+      "speaker": "me",
+      "jp": "はい、とてもいい町です。",
+      "kana": "はい、とてもいいまちです。",
+      "pl": "Tak, bardzo ładne miasto."
+    }
+  ],
+  "swaps": [
+    {
+      "id": "w01d2-s1",
+      "jp": "ワルシャワに住んでいます。",
+      "kana": "ワルシャワにすんでいます。",
+      "pl": "Mieszkam w Warszawie."
+    },
+    {
+      "id": "w01d2-s2",
+      "jp": "ひとりで住んでいます。",
+      "kana": "ひとりですんでいます。",
+      "pl": "Mieszkam sam."
+    },
+    {
+      "id": "w01d2-s3",
+      "jp": "ともだちと住んでいます。",
+      "kana": "ともだちとすんでいます。",
+      "pl": "Mieszkam z przyjacielem."
+    }
+  ]
+}
