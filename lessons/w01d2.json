@@ -2,7 +2,7 @@
   "lesson": "w01d2",
   "week": 1,
   "day": 2,
-  "titleJp": "どこに すんでいますか",
+  "titleJp": "どこに住んでいますか",
   "pattern": {
     "jp": "今クラクフに住んでいます。",
     "kana": "いまクラクフにすんでいます。",
@@ -26,7 +26,7 @@
     {
       "id": "w01d2-d3",
       "speaker": "partner",
-      "jp": "家族といっしょですか。",
+      "jp": "家族と一緒ですか。",
       "kana": "かぞくといっしょですか。",
       "pl": "Czy (mieszkasz) razem z rodziną?"
     },
@@ -40,14 +40,14 @@
     {
       "id": "w01d2-d5",
       "speaker": "partner",
-      "jp": "子どもはなんにんですか。",
+      "jp": "子どもは何人ですか。",
       "kana": "こどもはなんにんですか。",
       "pl": "Ile masz dzieci?"
     },
     {
       "id": "w01d2-d6",
       "speaker": "me",
-      "jp": "ふたりです。女の子と男の子です。",
+      "jp": "二人です。女の子と男の子です。",
       "kana": "ふたりです。おんなのことおとこのこです。",
       "pl": "Dwoje. Dziewczynkę i chłopca."
     },
@@ -75,13 +75,13 @@
     },
     {
       "id": "w01d2-s2",
-      "jp": "ひとりで住んでいます。",
+      "jp": "一人で住んでいます。",
       "kana": "ひとりですんでいます。",
       "pl": "Mieszkam sam."
     },
     {
       "id": "w01d2-s3",
-      "jp": "ともだちと住んでいます。",
+      "jp": "友達と住んでいます。",
       "kana": "ともだちとすんでいます。",
       "pl": "Mieszkam z przyjacielem."
     }
