@@ -1,0 +1,89 @@
+{
+  "day": 3,
+  "dialogue": [
+    {
+      "id": "w01d3-d1",
+      "jp": "こんにちは！はじめまして。",
+      "kana": "こんにちは！はじめまして。",
+      "pl": "Cześć! Miło mi poznać.",
+      "speaker": "partner"
+    },
+    {
+      "id": "w01d3-d2",
+      "jp": "はじめまして。{{self_jp}}です。",
+      "kana": "はじめまして。{{self_jp}}です。",
+      "pl": "Miło mi poznać. Jestem {{self_pl}}.",
+      "speaker": "me"
+    },
+    {
+      "id": "w01d3-d3",
+      "jp": "私はユキです。よろしくお願いします。",
+      "kana": "わたしはユキです。よろしくおねがいします。",
+      "pl": "Jestem Yuki. Polecam się.",
+      "speaker": "partner"
+    },
+    {
+      "id": "w01d3-d4",
+      "jp": "よろしくお願いします。ユキさんはどこから来ましたか。",
+      "kana": "よろしくおねがいします。ユキさんはどこからきましたか。",
+      "pl": "Polecam się. Yuki, skąd przyjechałaś?",
+      "speaker": "me"
+    },
+    {
+      "id": "w01d3-d5",
+      "jp": "日本から来ました。東京に住んでいます。",
+      "kana": "にほんからきました。とうきょうにすんでいます。",
+      "pl": "Przyjechałam z Japonii. Mieszkam w Tokio.",
+      "speaker": "partner"
+    },
+    {
+      "id": "w01d3-d6",
+      "jp": "そうですか。私はポーランドから来ました。",
+      "kana": "そうですか。わたしはポーランドからきました。",
+      "pl": "Rozumiem. Ja przyjechałem z Polski.",
+      "speaker": "me"
+    },
+    {
+      "id": "w01d3-d7",
+      "jp": "ポーランド！いいですね。",
+      "kana": "ポーランド！いいですね。",
+      "pl": "Polska! Świetnie.",
+      "speaker": "partner"
+    },
+    {
+      "id": "w01d3-d8",
+      "jp": "ありがとうございます。",
+      "kana": "ありがとうございます。",
+      "pl": "Dziękuję.",
+      "speaker": "me"
+    }
+  ],
+  "lesson": "w01d3",
+  "pattern": {
+    "jp": "はじめまして。よろしくお願いします。",
+    "kana": "はじめまして。よろしくおねがいします。",
+    "pl": "Miło mi poznać. Polecam się."
+  },
+  "swaps": [
+    {
+      "id": "w01d3-s1",
+      "jp": "私はケンです。",
+      "kana": "わたしはケンです。",
+      "pl": "Jestem Ken."
+    },
+    {
+      "id": "w01d3-s2",
+      "jp": "大阪に住んでいます。",
+      "kana": "おおさかにすんでいます。",
+      "pl": "Mieszkam w Osace."
+    },
+    {
+      "id": "w01d3-s3",
+      "jp": "京都から来ました。",
+      "kana": "きょうとからきました。",
+      "pl": "Przyjechałem z Kioto."
+    }
+  ],
+  "titleJp": "はじめまして",
+  "week": 1
+}

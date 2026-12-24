@@ -9,6 +9,10 @@
     {
       "lesson": "w01d2",
       "file": "lessons/w01d2.json"
+    },
+    {
+      "lesson": "w01d3",
+      "file": "lessons/w01d3.json"
     }
   ]
 }
