@@ -120,6 +120,62 @@
       "pl": "przyjaciel, przyjaciółka",
       "sourceLesson": "w01d2",
       "sourceSentenceJp": "友達と住んでいます。"
+    },
+    {
+      "id": "dict-16",
+      "jp": "銀行員",
+      "kana": "ぎんこういん",
+      "pl": "pracownik banku",
+      "sourceLesson": "w01d4",
+      "sourceSentenceJp": "ぎんこういんです。{{self_jp}}さんは？"
+    },
+    {
+      "id": "dict-17",
+      "jp": "仕事",
+      "kana": "しごと",
+      "pl": "praca",
+      "sourceLesson": "w01d4",
+      "sourceSentenceJp": "わたしは コンピューターの しごとを しています。"
+    },
+    {
+      "id": "dict-18",
+      "jp": "しています",
+      "kana": "しています",
+      "pl": "robię (teraz / zwykle)",
+      "sourceLesson": "w01d4",
+      "sourceSentenceJp": "わたしは コンピューターの しごとを しています。"
+    },
+    {
+      "id": "dict-19",
+      "jp": "働いています",
+      "kana": "はたらいています",
+      "pl": "pracuję, pracuje",
+      "sourceLesson": "w01d4",
+      "sourceSentenceJp": "そうですか。どこで はたらいていますか。"
+    },
+    {
+      "id": "dict-20",
+      "jp": "家",
+      "kana": "いえ",
+      "pl": "dom",
+      "sourceLesson": "w01d4",
+      "sourceSentenceJp": "いえで はたらいています。"
+    },
+    {
+      "id": "dict-21",
+      "jp": "毎日",
+      "kana": "まいにち",
+      "pl": "codziennie",
+      "sourceLesson": "w01d4",
+      "sourceSentenceJp": "いいですね。まいにちですか。"
+    },
+    {
+      "id": "dict-22",
+      "jp": "たいてい",
+      "kana": "たいてい",
+      "pl": "zazwyczaj",
+      "sourceLesson": "w01d4",
+      "sourceSentenceJp": "はい、たいてい いえです。"
     }
   ]
 }
