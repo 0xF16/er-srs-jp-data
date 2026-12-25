@@ -112,6 +112,14 @@
       "pl": "bardzo",
       "sourceLesson": "w01d2",
       "sourceSentenceJp": "はい、とても いい まちです。"
+    },
+    {
+      "id": "dict-15",
+      "jp": "友達",
+      "kana": "ともだち",
+      "pl": "przyjaciel, przyjaciółka",
+      "sourceLesson": "w01d2",
+      "sourceSentenceJp": "友達と住んでいます。"
     }
   ]
 }
