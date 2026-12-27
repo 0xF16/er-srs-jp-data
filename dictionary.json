@@ -176,6 +176,54 @@
       "pl": "zazwyczaj",
       "sourceLesson": "w01d4",
       "sourceSentenceJp": "はい、たいてい いえです。"
+    },
+    {
+      "id": "dict-23",
+      "jp": "会いました",
+      "kana": "あいました",
+      "pl": "spotkałem się",
+      "sourceLesson": "w01d4",
+      "sourceSentenceJp": "カフェで会いました。"
+    },
+    {
+      "id": "dict-24",
+      "jp": "乗り換えて",
+      "kana": "のりかえて",
+      "pl": "przesiadając się (forma て)",
+      "sourceLesson": "w01d4",
+      "sourceSentenceJp": "大阪で乗り換えてください。"
+    },
+    {
+      "id": "dict-25",
+      "jp": "携帯",
+      "kana": "けいたい",
+      "pl": "telefon komórkowy",
+      "sourceLesson": "w01d5",
+      "sourceSentenceJp": "これは携帯です。"
+    },
+    {
+      "id": "dict-26",
+      "jp": "鍵",
+      "kana": "かぎ",
+      "pl": "klucz",
+      "sourceLesson": "w01d5",
+      "sourceSentenceJp": "それは鍵です。"
+    },
+    {
+      "id": "dict-27",
+      "jp": "誰",
+      "kana": "だれ",
+      "pl": "kto",
+      "sourceLesson": "w01d5",
+      "sourceSentenceJp": "これは誰のかばんですか。"
+    },
+    {
+      "id": "dict-28",
+      "jp": "どういたしまして",
+      "kana": "どういたしまして",
+      "pl": "nie ma za co",
+      "sourceLesson": "w01d5",
+      "sourceSentenceJp": "どういたしまして。"
     }
   ]
 }
