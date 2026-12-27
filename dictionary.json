@@ -224,6 +224,70 @@
       "pl": "nie ma za co",
       "sourceLesson": "w01d5",
       "sourceSentenceJp": "どういたしまして。"
+    },
+    {
+      "id": "dict-29",
+      "jp": "今日",
+      "kana": "きょう",
+      "pl": "dziś",
+      "sourceLesson": "w01d7",
+      "sourceSentenceJp": "今日は何をしますか。"
+    },
+    {
+      "id": "dict-30",
+      "jp": "します",
+      "kana": "します",
+      "pl": "robię",
+      "sourceLesson": "w01d7",
+      "sourceSentenceJp": "今日は何をしますか。"
+    },
+    {
+      "id": "dict-31",
+      "jp": "見ました",
+      "kana": "みました",
+      "pl": "obejrzałem, widziałem",
+      "sourceLesson": "w01d7",
+      "sourceSentenceJp": "映画を見ました。"
+    },
+    {
+      "id": "dict-32",
+      "jp": "映画",
+      "kana": "えいが",
+      "pl": "film",
+      "sourceLesson": "w01d7",
+      "sourceSentenceJp": "映画を見ました。"
+    },
+    {
+      "id": "dict-33",
+      "jp": "今度",
+      "kana": "こんど",
+      "pl": "następnym razem, wkrótce",
+      "sourceLesson": "w01d7",
+      "sourceSentenceJp": "じゃあ、また今度。"
+    },
+    {
+      "id": "dict-34",
+      "jp": "勉強",
+      "kana": "べんきょう",
+      "pl": "nauka",
+      "sourceLesson": "w01d7",
+      "sourceSentenceJp": "日本語を勉強します。"
+    },
+    {
+      "id": "dict-35",
+      "jp": "頑張って",
+      "kana": "がんばって",
+      "pl": "powodzenia, trzymaj się (forma て od がんばる)",
+      "sourceLesson": "w01d7",
+      "sourceSentenceJp": "いいですね。頑張ってください。"
+    },
+    {
+      "id": "dict-36",
+      "jp": "ください",
+      "kana": "ください",
+      "pl": "proszę daj / proszę zrób",
+      "sourceLesson": "w01d7",
+      "sourceSentenceJp": "いいですね。頑張ってください。"
     }
   ]
 }
