@@ -29,6 +29,10 @@
     {
       "lesson": "w01d7",
       "file": "lessons/w01d7.json"
+    },
+    {
+      "lesson": "w02d1",
+      "file": "lessons/w02d1.json"
     }
   ]
 }
