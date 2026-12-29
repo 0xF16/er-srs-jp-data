@@ -33,6 +33,10 @@
     {
       "lesson": "w02d1",
       "file": "lessons/w02d1.json"
+    },
+    {
+      "lesson": "w02d2",
+      "file": "lessons/w02d2.json"
     }
   ]
 }

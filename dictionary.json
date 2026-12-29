@@ -288,6 +288,46 @@
       "pl": "proszę daj / proszę zrób",
       "sourceLesson": "w01d7",
       "sourceSentenceJp": "いいですね。頑張ってください。"
+    },
+    {
+      "id": "dict-37",
+      "jp": "いらっしゃいませ",
+      "kana": "いらっしゃいませ",
+      "pl": "witamy (w sklepie mówi sprzedawca)",
+      "sourceLesson": "w02d1",
+      "sourceSentenceJp": "いらっしゃいませ。"
+    },
+    {
+      "id": "dict-38",
+      "jp": "どう",
+      "kana": "どう",
+      "pl": "jak",
+      "sourceLesson": "w02d1",
+      "sourceSentenceJp": "サイズはどうしますか。"
+    },
+    {
+      "id": "dict-39",
+      "jp": "かしこまりました",
+      "kana": "かしこまりました",
+      "pl": "zrozumiałem, już się robi (obsługa klienta)",
+      "sourceLesson": "w02d1",
+      "sourceSentenceJp": "かしこまりました。他に何かありますか。"
+    },
+    {
+      "id": "dict-40",
+      "jp": "他",
+      "kana": "ほか",
+      "pl": "inny, pozostały",
+      "sourceLesson": "w02d1",
+      "sourceSentenceJp": "かしこまりました。他に何かありますか。"
+    },
+    {
+      "id": "dict-41",
+      "jp": "結構です",
+      "kana": "けっこうです",
+      "pl": "nie, dziękuję / wystarczy",
+      "sourceLesson": "w02d1",
+      "sourceSentenceJp": "いいえ、結構です。ありがとうございます。"
     }
   ]
 }
