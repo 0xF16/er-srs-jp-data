@@ -328,6 +328,110 @@
       "pl": "nie, dziękuję / wystarczy",
       "sourceLesson": "w02d1",
       "sourceSentenceJp": "いいえ、結構です。ありがとうございます。"
+    },
+    {
+      "id": "dict-42",
+      "jp": "いくら",
+      "kana": "いくら",
+      "pl": "ile kosztuje",
+      "sourceLesson": "w02d2",
+      "sourceSentenceJp": "すみません、これはいくらですか。"
+    },
+    {
+      "id": "dict-43",
+      "jp": "サンドイッチ",
+      "kana": "サンドイッチ",
+      "pl": "kanapka",
+      "sourceLesson": "w02d2",
+      "sourceSentenceJp": "サンドイッチはいくらですか。"
+    },
+    {
+      "id": "dict-44",
+      "jp": "全部",
+      "kana": "ぜんぶ",
+      "pl": "wszystko, razem",
+      "sourceLesson": "w02d2",
+      "sourceSentenceJp": "全部で七百五十円です。"
+    },
+    {
+      "id": "dict-45",
+      "jp": "千二百円",
+      "kana": "せんにひゃくえん",
+      "pl": "1200 jenów",
+      "sourceLesson": "w02d2",
+      "sourceSentenceJp": "千二百円です。"
+    },
+    {
+      "id": "dict-46",
+      "jp": "三百八十円",
+      "kana": "さんびゃくはちじゅうえん",
+      "pl": "380 jenów",
+      "sourceLesson": "w02d2",
+      "sourceSentenceJp": "三百八十円です。"
+    },
+    {
+      "id": "dict-47",
+      "jp": "百五十円",
+      "kana": "ひゃくごじゅうえん",
+      "pl": "150 jenów",
+      "sourceLesson": "w02d2",
+      "sourceSentenceJp": "百五十円です。"
+    },
+    {
+      "id": "dict-48",
+      "jp": "探しています",
+      "kana": "さがしています",
+      "pl": "szukam (teraz)",
+      "sourceLesson": "w02d3",
+      "sourceSentenceJp": "いらっしゃいませ。何を探していますか。"
+    },
+    {
+      "id": "dict-49",
+      "jp": "あちら",
+      "kana": "あちら",
+      "pl": "tam / w tamtą stronę (uprzejmiej)",
+      "sourceLesson": "w02d3",
+      "sourceSentenceJp": "あちらです。パンの横です。"
+    },
+    {
+      "id": "dict-50",
+      "jp": "横",
+      "kana": "よこ",
+      "pl": "bok, obok",
+      "sourceLesson": "w02d3",
+      "sourceSentenceJp": "あちらです。パンの横です。"
+    },
+    {
+      "id": "dict-51",
+      "jp": "近く",
+      "kana": "ちかく",
+      "pl": "pobliże, blisko",
+      "sourceLesson": "w02d3",
+      "sourceSentenceJp": "レジの近くです。"
+    },
+    {
+      "id": "dict-52",
+      "jp": "分かりました",
+      "kana": "わかりました",
+      "pl": "zrozumiałem, rozumiem",
+      "sourceLesson": "w02d3",
+      "sourceSentenceJp": "分かりました。"
+    },
+    {
+      "id": "dict-53",
+      "jp": "他に",
+      "kana": "ほかに",
+      "pl": "poza tym, jeszcze coś",
+      "sourceLesson": "w02d3",
+      "sourceSentenceJp": "他に何かありますか。"
+    },
+    {
+      "id": "dict-54",
+      "jp": "大丈夫です",
+      "kana": "だいじょうぶです",
+      "pl": "wszystko w porządku / nie trzeba",
+      "sourceLesson": "w02d3",
+      "sourceSentenceJp": "いいえ、大丈夫です。"
     }
   ]
 }
