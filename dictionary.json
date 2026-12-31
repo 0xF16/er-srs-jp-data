@@ -432,6 +432,30 @@
       "pl": "wszystko w porządku / nie trzeba",
       "sourceLesson": "w02d3",
       "sourceSentenceJp": "いいえ、大丈夫です。"
+    },
+    {
+      "id": "dict-55",
+      "jp": "電車",
+      "kana": "でんしゃ",
+      "pl": "pociąg (miejski)",
+      "sourceLesson": "w02d1",
+      "sourceSentenceJp": "電車で行きます。"
+    },
+    {
+      "id": "dict-56",
+      "jp": "行きます",
+      "kana": "いきます",
+      "pl": "idę, jadę",
+      "sourceLesson": "w02d1",
+      "sourceSentenceJp": "電車で行きます。"
+    },
+    {
+      "id": "dict-57",
+      "jp": "袋",
+      "kana": "ふくろ",
+      "pl": "torba, reklamówka",
+      "sourceLesson": "w02d4",
+      "sourceSentenceJp": "袋は要りません。温めてください。"
     }
   ]
 }
